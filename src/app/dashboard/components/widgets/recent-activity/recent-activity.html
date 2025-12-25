@@ -1,0 +1,14 @@
+<mat-card class="activity-card">
+    <div class="header">
+        <div class="title">Recent Activity</div>
+        <button mat-button color="primary">View All</button>
+    </div>
+
+    <mat-list>
+        <mat-list-item *ngFor="let item of activities">
+            <mat-icon matListItemIcon [style.color]="item.iconColor">{{item.icon}}</mat-icon>
+            <div matListItemTitle>{{item.title}}</div>
+            <div matListItemLine>{{item.time}}</div>
+        </mat-list-item>
+    </mat-list>
+</mat-card>

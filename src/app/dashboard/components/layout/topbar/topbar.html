@@ -1,0 +1,28 @@
+<mat-toolbar color="primary" class="topbar">
+    <button mat-icon-button (click)="menuClick.emit()" class="menu-button">
+        <mat-icon>menu</mat-icon>
+    </button>
+
+    <span class="logo">Antigravity</span>
+
+    <span class="spacer"></span>
+
+    <div class="search-bar">
+        <mat-icon class="search-icon">search</mat-icon>
+        <input type="text" placeholder="Search..." class="search-input">
+    </div>
+
+    <span class="spacer"></span>
+
+    <button mat-icon-button>
+        <mat-icon>notifications</mat-icon>
+    </button>
+
+    <button mat-icon-button [matMenuTriggerFor]="userMenu">
+        <mat-icon>account_circle</mat-icon>
+    </button>
+    <mat-menu #userMenu="matMenu">
+        <button mat-menu-item>Profile</button>
+        <button mat-menu-item>Logout</button>
+    </mat-menu>
+</mat-toolbar>

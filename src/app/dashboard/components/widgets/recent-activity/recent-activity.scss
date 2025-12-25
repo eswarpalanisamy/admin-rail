@@ -1,0 +1,20 @@
+.activity-card {
+    height: 100%;
+    padding: 0 !important; // List handles padding
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 16px 0 16px;
+
+    .title {
+        font-weight: 500;
+        color: #666;
+    }
+}
+
+mat-list-item {
+    height: 72px;
+}

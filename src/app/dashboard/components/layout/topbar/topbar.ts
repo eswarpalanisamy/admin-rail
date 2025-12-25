@@ -1,0 +1,11 @@
+import { Component, EventEmitter, Output } from '@angular/core';
+
+@Component({
+  selector: 'app-topbar',
+  standalone: false,
+  templateUrl: './topbar.html',
+  styleUrl: './topbar.scss'
+})
+export class TopbarComponent {
+  @Output() menuClick = new EventEmitter<void>();
+}

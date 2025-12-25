@@ -1,0 +1,45 @@
+<div class="dashboard-grid">
+    <!-- Stats Row -->
+    <div class="row stats-row">
+        <app-stat-card icon="assignment" label="Total Workflows" value="1,248" [trend]="12"
+            iconColor="#3f51b5"></app-stat-card>
+        <app-stat-card icon="check_circle" label="Success Rate" value="98.5%" [trend]="2.4" iconColor="#4caf50"
+            iconBgColor="rgba(76, 175, 80, 0.1)"></app-stat-card>
+        <app-stat-card icon="timelapse" label="Avg Response" value="124ms" [trend]="-1.2" iconColor="#ff9800"
+            iconBgColor="rgba(255, 152, 0, 0.1)"></app-stat-card>
+        <app-stat-card icon="group" label="Active Users" value="842" [trend]="5.7" iconColor="#e91e63"
+            iconBgColor="rgba(233, 30, 99, 0.1)"></app-stat-card>
+    </div>
+
+    <!-- Main Content Row -->
+    <div class="row main-row">
+        <!-- Left Column (Chart & Quick Actions) -->
+        <div class="col-main">
+            <div class="chart-section">
+                <app-analytics-chart></app-analytics-chart>
+            </div>
+
+            <!-- Added Workflow Runs Widget -->
+            <app-recent-workflow-runs></app-recent-workflow-runs>
+
+            <div class="quick-actions-grid">
+                <app-quick-action-card icon="add_circle" title="New Workflow" subtitle="Create a new automation process"
+                    color="#3f51b5"></app-quick-action-card>
+                <app-quick-action-card icon="error" title="View Breaches" subtitle="3 critical alerts need attention"
+                    color="#f44336"></app-quick-action-card>
+                <app-quick-action-card icon="replay" title="Re-run Failed" subtitle="Retry last 5 failed jobs"
+                    color="#ff9800"></app-quick-action-card>
+            </div>
+        </div>
+
+        <!-- Right Column (Balance & Activity) -->
+        <div class="col-side">
+            <div class="balance-section">
+                <app-account-balance-card></app-account-balance-card>
+            </div>
+            <div class="activity-section">
+                <app-recent-activity></app-recent-activity>
+            </div>
+        </div>
+    </div>
+</div>

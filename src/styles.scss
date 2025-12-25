@@ -1,0 +1,15 @@
+@use '@angular/material' as mat;
+
+// Use a prebuilt theme to avoid SCSS API version issues
+@use '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #f5f7fa;
+}

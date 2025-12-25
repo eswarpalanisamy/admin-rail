@@ -1,0 +1,15 @@
+<mat-card class="stat-card">
+    <mat-card-content class="content">
+        <div class="icon-container" [style.background-color]="iconBgColor">
+            <mat-icon [style.color]="iconColor">{{icon}}</mat-icon>
+        </div>
+        <div class="info">
+            <div class="label">{{label}}</div>
+            <div class="value">{{value}}</div>
+            <div class="trend" [class.positive]="trend > 0" [class.negative]="trend < 0">
+                <mat-icon class="trend-icon">{{trendIcon}}</mat-icon>
+                <span>{{trendText}}%</span>
+            </div>
+        </div>
+    </mat-card-content>
+</mat-card>

@@ -1,0 +1,24 @@
+<mat-card class="balance-card">
+    <div class="header">
+        <div class="title">Account Balance</div>
+        <button mat-icon-button><mat-icon>more_vert</mat-icon></button>
+    </div>
+
+    <div class="balance-section">
+        <div class="amount">$12,345.00</div>
+        <div class="status">Available</div>
+    </div>
+
+    <div class="credits-section">
+        <div class="credit-row">
+            <span>Monthly Credits</span>
+            <span>850 / 1000</span>
+        </div>
+        <mat-progress-bar mode="determinate" value="85" color="primary" class="progress"></mat-progress-bar>
+    </div>
+
+    <div class="actions">
+        <button mat-flat-button color="primary" class="add-btn">Add Credit</button>
+        <button mat-stroked-button class="transfer-btn">Transfer</button>
+    </div>
+</mat-card>

@@ -1,0 +1,89 @@
+// Reusing similar styles as Login for consistency
+.signup-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f5f9fc;
+}
+
+.signup-header {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+
+    h1 {
+        color: #4a90e2;
+        font-size: 32px;
+        font-weight: 400;
+        margin: 0;
+    }
+}
+
+.signup-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    background: white;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+::ng-deep .mat-mdc-form-field {
+    width: 100%;
+}
+
+::ng-deep .mat-mdc-text-field-wrapper {
+    background-color: white !important;
+}
+
+::ng-deep .mat-mdc-form-field-subscript-wrapper {
+    margin-bottom: 0.5em;
+}
+
+.signup-button {
+    width: 100%;
+    height: 48px;
+    font-size: 16px;
+    box-shadow: none !important;
+    margin-top: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 25px;
+    font-size: 14px;
+
+    .text-muted {
+        color: #666;
+    }
+
+    .link {
+        color: #3498db;
+        text-decoration: none;
+        font-weight: 500;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

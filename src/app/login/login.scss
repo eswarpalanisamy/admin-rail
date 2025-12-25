@@ -1,0 +1,91 @@
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f5f9fc; // Very light blue background matches typical enterprise app
+}
+
+.login-header {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+
+    h1 {
+        color: #4a90e2; // Light blue accent
+        font-size: 32px;
+        font-weight: 400;
+        margin: 0;
+    }
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px 10px; // Extra padding inside card
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important; // Subtle shadow
+    background: white;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+// Override Angular Material Form Field Styles to match reference
+::ng-deep .mat-mdc-form-field {
+    width: 100%;
+}
+
+::ng-deep .mat-mdc-text-field-wrapper {
+    background-color: white !important;
+}
+
+::ng-deep .mat-mdc-form-field-subscript-wrapper {
+    margin-bottom: 0.5em; // Add space for errors not to jump too much
+}
+
+.checkbox-group {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.login-button {
+    width: 100%;
+    height: 48px;
+    font-size: 16px;
+    // background-color: #3498db !important; // Removed to use Material Primary
+    box-shadow: none !important;
+
+    &:disabled {
+        // background-color: #a0cceb !important;
+    }
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+
+    .link {
+        color: #3498db;
+        text-decoration: none;
+        font-size: 14px;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

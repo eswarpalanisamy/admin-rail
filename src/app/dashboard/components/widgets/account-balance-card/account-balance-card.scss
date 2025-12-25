@@ -1,0 +1,59 @@
+.balance-card {
+    height: 100%;
+    padding: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    .title {
+        font-weight: 500;
+        color: #666;
+    }
+}
+
+.balance-section {
+    margin-bottom: 24px;
+
+    .amount {
+        font-size: 32px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    .status {
+        color: #4caf50;
+        font-size: 13px;
+        font-weight: 500;
+        margin-top: 4px;
+    }
+}
+
+.credits-section {
+    margin-bottom: 24px;
+
+    .credit-row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 8px;
+    }
+
+    .progress {
+        height: 6px;
+        border-radius: 3px;
+    }
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+
+    button {
+        flex: 1;
+    }
+}

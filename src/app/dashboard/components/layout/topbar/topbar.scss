@@ -1,0 +1,51 @@
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background: white; // Or primary color if desired, usage said white cards but topbar usually distinct
+    color: #333; // If white background
+}
+
+.spacer {
+    flex: 1 1 auto;
+}
+
+.logo {
+    margin-left: 8px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #3f51b5; // Indigo
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: #f1f3f4;
+    padding: 4px 12px;
+    border-radius: 8px;
+    width: 300px;
+    margin: 0 16px;
+
+    .search-icon {
+        color: #5f6368;
+        margin-right: 8px;
+        font-size: 20px;
+        width: 20px;
+        height: 20px;
+    }
+
+    .search-input {
+        border: none;
+        background: transparent;
+        outline: none;
+        width: 100%;
+        font-family: inherit;
+    }
+}
+
+@media (max-width: 600px) {
+    .search-bar {
+        display: none; // Hide on mobile for simplicity or make expandable
+    }
+}
