@@ -12,6 +12,9 @@ import { AnalyticsChartComponent } from './components/widgets/analytics-chart/an
 import { AccountBalanceCardComponent } from './components/widgets/account-balance-card/account-balance-card';
 import { RecentActivityComponent } from './components/widgets/recent-activity/recent-activity';
 import { RecentWorkflowRunsComponent } from './components/widgets/recent-workflow-runs/recent-workflow-runs';
+import { WorkflowsComponent } from './pages/workflows/workflows';
+import { WorkflowCardComponent } from './components/workflows/workflow-card/workflow-card';
+import { WorkflowTabsComponent } from './components/workflows/workflow-tabs/workflow-tabs';
 
 import { MatSidenavModule } from '@angular/material/sidenav';
 import { MatToolbarModule } from '@angular/material/toolbar';
@@ -27,6 +30,7 @@ import { MatProgressBarModule } from '@angular/material/progress-bar';
 import { MatTableModule } from '@angular/material/table';
 import { MatPaginatorModule } from '@angular/material/paginator';
 import { MatChipsModule } from '@angular/material/chips';
+import { MatTooltipModule } from '@angular/material/tooltip';
 import { BaseChartDirective, provideCharts, withDefaultRegisterables } from 'ng2-charts';
 
 @NgModule({
@@ -40,7 +44,10 @@ import { BaseChartDirective, provideCharts, withDefaultRegisterables } from 'ng2
     AnalyticsChartComponent,
     AccountBalanceCardComponent,
     RecentActivityComponent,
-    RecentWorkflowRunsComponent
+    RecentWorkflowRunsComponent,
+    WorkflowsComponent,
+    WorkflowCardComponent,
+    WorkflowTabsComponent
   ],
   providers: [provideCharts(withDefaultRegisterables())],
   imports: [
@@ -60,6 +67,7 @@ import { BaseChartDirective, provideCharts, withDefaultRegisterables } from 'ng2
     MatTableModule,
     MatPaginatorModule,
     MatChipsModule,
+    MatTooltipModule,
     BaseChartDirective
   ]
 })

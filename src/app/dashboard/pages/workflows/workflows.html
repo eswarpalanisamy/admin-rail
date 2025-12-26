@@ -1,0 +1,40 @@
+<div class="workflows-page">
+    <div class="page-header">
+        <div class="title-section">
+            <h1 class="page-title">Workflows</h1>
+            <div class="page-subtitle">Manage and monitor your automation workflows</div>
+        </div>
+        <div class="actions">
+            <button mat-stroked-button>
+                <mat-icon>filter_list</mat-icon> Filter
+            </button>
+            <button mat-raised-button color="primary">
+                <mat-icon>add</mat-icon> New Workflow
+            </button>
+        </div>
+    </div>
+
+    <div class="search-summary-row">
+        <mat-form-field appearance="outline" class="search-field">
+            <mat-icon matPrefix>search</mat-icon>
+            <input matInput placeholder="Search workflows...">
+        </mat-form-field>
+
+        <div class="status-summary">
+            <div class="status-item">
+                <span class="dot active"></span>
+                <span class="label">4 Active</span>
+            </div>
+            <div class="status-item">
+                <span class="dot paused"></span>
+                <span class="label">1 Paused</span>
+            </div>
+            <div class="status-item">
+                <span class="dot error"></span>
+                <span class="label">1 Error</span>
+            </div>
+        </div>
+    </div>
+
+    <app-workflow-tabs></app-workflow-tabs>
+</div>

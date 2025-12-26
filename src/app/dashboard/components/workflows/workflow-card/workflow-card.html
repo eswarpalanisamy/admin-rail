@@ -1,0 +1,52 @@
+<mat-card class="workflow-card" matRipple>
+    <div class="header">
+        <div class="info">
+            <div class="top-row">
+                <span class="workflow-name">{{workflow.name}}</span>
+                <span class="status-pill" [class]="workflow.status.toLowerCase()">{{workflow.status}}</span>
+            </div>
+            <div class="description">{{workflow.description}}</div>
+        </div>
+
+        <div class="actions">
+            <button mat-icon-button class="action-btn" matTooltip="Pause/Resume">
+                <mat-icon>{{ workflow.status === 'ACTIVE' ? 'pause_circle_outline' : 'play_circle_outline' }}</mat-icon>
+            </button>
+            <button mat-icon-button [matMenuTriggerFor]="menu">
+                <mat-icon>more_vert</mat-icon>
+            </button>
+            <mat-menu #menu="matMenu">
+                <button mat-menu-item>
+                    <mat-icon>edit</mat-icon> Details
+                </button>
+                <button mat-menu-item>
+                    <mat-icon>history</mat-icon> Runs
+                </button>
+                <button mat-menu-item class="delete-item">
+                    <mat-icon color="warn">delete</mat-icon> Delete
+                </button>
+            </mat-menu>
+        </div>
+    </div>
+
+    <mat-divider></mat-divider>
+
+    <div class="metadata">
+        <div class="meta-item">
+            <div class="label">Last Run</div>
+            <div class="value">{{workflow.lastRun}}</div>
+        </div>
+        <div class="meta-item">
+            <div class="label">Next Run</div>
+            <div class="value">{{workflow.nextRun}}</div>
+        </div>
+        <div class="meta-item">
+            <div class="label">Success Rate</div>
+            <div class="value success-text">{{workflow.successRate}}%</div>
+        </div>
+        <div class="meta-item">
+            <div class="label">Avg Duration</div>
+            <div class="value">{{workflow.avgDuration}}</div>
+        </div>
+    </div>
+</mat-card>

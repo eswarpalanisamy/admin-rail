@@ -1,0 +1,77 @@
+.workflows-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+
+    .page-title {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+    .page-subtitle {
+        color: #666;
+        margin-top: 4px;
+        font-size: 14px;
+    }
+
+    .actions {
+        display: flex;
+        gap: 12px;
+    }
+}
+
+.search-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.search-field {
+    width: 400px;
+
+    mat-icon {
+        color: #888;
+        margin-right: 8px;
+    }
+}
+
+.status-summary {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+
+    .status-item {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 500;
+        color: #444;
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 8px;
+
+            &.active {
+                background-color: #4caf50;
+            }
+
+            &.paused {
+                background-color: #ff9800;
+            }
+
+            &.error {
+                background-color: #f44336;
+            }
+        }
+    }
+}
